@@ -1,0 +1,8 @@
+title: "耐量子暗号時代に備える！エンジニアのためのセキュリティ新常識"
+summary: "AIと量子コンピュータの進化により既存の暗号技術が直面するリスクと、組織が今すぐ導入すべき「耐量子暗号」への移行ステップをエンジニア向けに3分で解説する実用ガイド。"
+topics: ["security", "ai", "quantum", "infrastructure"]
+published: false
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
