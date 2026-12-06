@@ -1,0 +1,8 @@
+title: "業務理解のスキル化による開発投資最大化ガイド"
+summary: "属人化する業務プロセスをドキュメント化とシステム化でコード化し、思考コストを極限まで削減。生まれた余力を新規開発投資へ50%以上割り当てるための実践的エンジニアリング手法を解説します。"
+topics: ["productivity", "management", "workflow", "efficiency"]
+published: true
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
