@@ -1,0 +1,8 @@
+title: "AIの調べ方が激変する「いもづる式」調査術"
+summary: "AIの浅い回答に満足していませんか？一つの答えから次へ連鎖させる「いもづる式」プロンプトや、データ元の検証、表形式への整理術をマスターし、AI調査の精度を劇的に向上させる実践ガイドです。"
+topics: ["ai", "productivity", "prompt", "chatgpt"]
+published: true
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
