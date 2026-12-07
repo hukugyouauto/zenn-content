@@ -1,0 +1,8 @@
+title: "Google Pillowfort超入門：言葉だけでゲームを作る"
+summary: "Googleが公開した新型ゲーム生成AI「Pillowfort」の基本から応用までを完全解説。プログラミング不要でチャットだけでゲームを構築し、友人と共有する実践的な手順を学ぶことができます。"
+topics: ["ai", "google", "gamedev", "productivity"]
+published: true
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
