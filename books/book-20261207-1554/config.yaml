@@ -1,0 +1,8 @@
+title: "富士通国産AI「Fugaku-LLM」フルスクラッチ開発の全貌と実装"
+summary: "富士通が開発した国産LLMはなぜ蒸留を使わないのか。フルスクラッチの理由、国内特化のカスタマイズ性、そしてエンタープライズ利用における高い安全性をエンジニア向けに詳しく解説します。"
+topics: ["ai", "llm", "fujitsu", "tech"]
+published: false
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
