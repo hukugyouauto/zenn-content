@@ -1,0 +1,8 @@
+title: "GitHub Pagesで規約違反になる理由と安全なサイト公開手順"
+summary: "GitHub Pagesでアダルトコンテンツ等を公開するとアカウントが即座に凍結されるリスクについて解説します。規約の正確な理解と、安全な公開場所の選び方を学ぶ実践的な技術書です。"
+topics: ["github", "git", "webdev", "security"]
+published: false
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
