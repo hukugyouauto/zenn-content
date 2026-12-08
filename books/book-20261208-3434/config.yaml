@@ -1,0 +1,8 @@
+title: "はてなブックマークで振り返るインターネットの歴史と導線設計"
+summary: "はてなブックマークへの懐かしい流入経路をたどりながら、Webメディアのリンク構造、ブラウザツールバーの活用、SNSシェアの変遷を現代のWebマーケティングと導線設計の視点で紐解く実践的考察本です。"
+topics: ["web", "history", "marketing", "tips"]
+published: false
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
