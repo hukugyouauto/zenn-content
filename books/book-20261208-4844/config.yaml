@@ -1,0 +1,8 @@
+title: "徳丸本第3版で学ぶセキュアWeb開発実践ガイド"
+summary: "大定番の「体系的に学ぶ 安全なWebアプリケーションの作り方」第3版のポイントを徹底解説。最新のサイバー攻撃トレンドに合わせた実装上の対策と現場の失敗を防ぐノウハウを網羅。"
+topics: ["security", "web", "php", "programming"]
+published: true
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
