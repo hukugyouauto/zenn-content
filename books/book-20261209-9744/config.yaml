@@ -1,0 +1,8 @@
+title: "分散データベースの整合性と二段階コミットの罠"
+summary: "分散システムにおける二段階コミットの限界と、最新の分散データベースが採用する時刻同期メカニズムをエンジニア向けに徹底解説します。"
+topics: ["database", "architecture", "backend", "distributed"]
+published: false
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
