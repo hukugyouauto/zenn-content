@@ -1,0 +1,8 @@
+title: "モンベル情報漏えいに学ぶ！フィッシング対策とアカウント防衛術"
+summary: "モンベルの大規模情報漏えい事案を契機に、偽iCloudメールなどの標的型攻撃から身を守るための具体的な防衛策を徹底解説。リンクの不審点見極め、パスワード即時変更、公式サイトからの確実な確認手順を網羅した実践ガイドです。"
+topics: ["security", "phishing", "apple", "cybersecurity"]
+published: false
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
