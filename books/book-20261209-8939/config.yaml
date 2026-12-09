@@ -1,0 +1,8 @@
+title: "Claudeの安全性強化とプロンプト規制対策ガイド"
+summary: "Anthropic社Claudeにおけるセキュリティガードレール強化の背景と、安全かつ規約に違反しないプロンプト設計の実践手法を解説します。"
+topics: ["claude", "ai", "security", "prompt"]
+published: false
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
