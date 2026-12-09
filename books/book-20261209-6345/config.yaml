@@ -1,0 +1,8 @@
+title: "Claude自動化ハック：複雑なタスクを確実に完遂させる技術"
+summary: "AIに複雑な作業を任せると途中で止まる問題を解決。最新の知見に基づき、手順の分割、エラーリカバリ、ツール制限を活用して最後まで正確に自動化をやり切る実践テクニックを解説します。"
+topics: ["claude", "ai", "automation", "productivity"]
+published: false
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
