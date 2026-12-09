@@ -1,0 +1,8 @@
+title: "AIがテストを全自動で書いてくれるQA自動化の裏技"
+summary: "開発後の面倒なテストや品質チェックをAIに完全に任せる実践テクニックを解説。テスト自動化、非エンジニアでもできる確認環境、不具合の早期発見でチームの品質管理を劇的に効率化します。"
+topics: ["ai", "testing", "automation", "productivity"]
+published: false
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
