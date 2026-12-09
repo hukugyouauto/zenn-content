@@ -1,0 +1,8 @@
+title: "黒い画面不要！Cloudflare新ツールの最短設定術"
+summary: "Cloudflareの最新専用ツール「Cloudflare CLI 1.10」を活用し、面倒な黒い画面操作やログインの手間を激減させる実用的な設定ガイド。初心者でも一瞬で環境構築からセキュリティ対策まで完了する時短ノウハウを解説します。"
+topics: ["cloudflare", "productivity", "security", "tools"]
+published: false
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
