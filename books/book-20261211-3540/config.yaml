@@ -1,0 +1,8 @@
+title: "Cloudflare新CLIツール完全ガイド"
+summary: "黒い画面での複雑な操作不要！Cloudflareの新公式CLIツールを活用し、API管理からAIエージェント連携までの実践的な設定手順を初心者向けに徹底解説します。"
+topics: ["cloudflare", "cli", "automation", "ai"]
+published: false
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
