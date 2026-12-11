@@ -1,0 +1,8 @@
+title: "自然すぎる最新音声合成の導入と実践ガイド"
+summary: "漢字の正答率95%を誇る最新音声読み上げソフトの導入手順を解説。難しい地名やアクセントも自然に読み上げ、ナレーション制作を劇的に効率化します。"
+topics: ["ai", "tts", "python", "tools"]
+published: false
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
