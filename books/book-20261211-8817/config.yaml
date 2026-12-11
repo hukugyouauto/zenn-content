@@ -1,0 +1,8 @@
+title: "AI時代の開発がヤバイ！非決定論の罠と克服ルール"
+summary: "AIとクラウドの「非決定論」が重なることで発生する複雑なバグの原因を解明し、予測困難なシステム開発を安定させるための実践的なルールと運用ノウハウを徹底解説します。"
+topics: ["ai", "devops", "architecture", "cloud"]
+published: false
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
