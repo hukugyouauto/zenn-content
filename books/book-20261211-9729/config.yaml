@@ -1,0 +1,8 @@
+title: "超高速ファイラーZed/Arke完全活用ガイド"
+summary: "Windows標準エクスプローラーの重さに悩む方必見。RustとGPUアクセラレーションで爆速動作を実現する次世代ファイラー「Arke」の導入から実用的なタブ・プレビュー活用術まで徹底解説。"
+topics: ["windows", "productivity", "tools", "rust"]
+published: false
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
