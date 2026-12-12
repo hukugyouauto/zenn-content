@@ -1,0 +1,8 @@
+title: "セコム証明書失効問題の緊急対策とWebサイト運用マニュアル"
+summary: "セコムトラストシステムズの証明書不備による14万件失効問題について、大学や病院などの管理者が今すぐ実行すべき緊急確認手順と移行の実践ノウハウを徹底解説します。"
+topics: ["security", "ssl", "infrastructure", "devops"]
+published: true
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
