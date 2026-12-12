@@ -1,0 +1,8 @@
+title: "新SNSシータ完全ガイド：非中央集権プラットフォームの導入と運用"
+summary: "新SNSシータの仕組みや参加手順を徹底解説。協同組合モデルによるオープンソース運営、プライバシー保護の技術的背景、今後の活用法を学び、次世代のネットワーク構築の基礎をマスターする実用的な一冊です。"
+topics: ["sns", "opensource", "privacy", "community"]
+published: true
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
