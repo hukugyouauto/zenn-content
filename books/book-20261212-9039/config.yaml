@@ -1,0 +1,8 @@
+title: "ソースネクスト情報流出事件の全貌と個人ができる自衛策"
+summary: "ソースネクスト社の不正アクセス事件の最終報告をもとに、原因と影響、そして私たちが今日から実践すべき具体的なセキュリティ対策をエンジニア目線で徹底解説します。"
+topics: ["security", "cybersecurity", "privacy", "infra"]
+published: false
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
