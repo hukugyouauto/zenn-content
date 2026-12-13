@@ -1,0 +1,8 @@
+title: "Remotion × Claude Codeで作る動画自動生成実践ガイド"
+summary: "エンジニア必見！Claude CodeとRemotionを組み合わせ、テキスト指示とプログラム制御でアプリの紹介動画やチュートリアルを完全自動生成する最先端の手法を解説します。"
+topics: ["remotion", "claude", "typescript", "automation"]
+published: false
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
