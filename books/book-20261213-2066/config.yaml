@@ -1,0 +1,8 @@
+title: "AzureとAWSで防ぐ認可ミス対策完全ガイド"
+summary: "情報漏洩の主要因である認可の書き忘れを防ぐため、AzureとAWSのクラウド機能を用いたアクセス制御や、開発時の自動テストによる機械的なチェック手法を実務目線で徹底解説します。"
+topics: ["azure", "aws", "security", "cloud"]
+published: false
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
