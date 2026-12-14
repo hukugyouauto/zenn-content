@@ -1,0 +1,8 @@
+title: "AIのブラックボックス問題と安全性の実務対策"
+summary: "Anthropic社CEOが警鐘を鳴らすAIの不可解な学習メカニズムを解説。ブラックボックス化や予期せぬ挙動への対策、実務で使えるガードレール技術の導入ノウハウを網羅した実践的な一冊です。"
+topics: ["ai", "security", "python", "machinelearning"]
+published: false
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
