@@ -1,0 +1,8 @@
+title: "GoogleのAI規制とGmail安全対策の実践ガイド"
+summary: "Googleによる他社AIアクセス規制の背景とGmailのセキュリティ変更点を徹底解説。非公式ツールの遮断に備える公式API連携と安全なツール選びの実践ノウハウをまとめました。"
+topics: ["gmail", "ai", "security", "google"]
+published: true
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
