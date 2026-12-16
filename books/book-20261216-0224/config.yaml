@@ -1,0 +1,8 @@
+title: "まつもとゆきひろ流・AI完全丸投げ開発の極意"
+summary: "Rubyの生みの親が実践するAI開発のワークフローを徹底解説。コード作成からレビューまでをAIに委譲し、人間は意思決定に集中する新しい開発スタイルを学びます。"
+topics: ["ai", "ruby", "productivity", "workflow"]
+published: true
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
