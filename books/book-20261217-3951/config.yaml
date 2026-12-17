@@ -1,0 +1,8 @@
+title: "Android Auto×Geminiで変わる車内音声操作完全ガイド"
+summary: "Android AutoとGemini連携による車内作業の効率化手法を解説。走行中の長文メール音声要約、重要メッセージの管理、Googleカレンダーのリスケジュールまで、安全かつ確実に音声操作を活用する実践設定ノウハウを凝縮。"
+topics: ["android", "gemini", "androidauto", "ai"]
+published: false
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
