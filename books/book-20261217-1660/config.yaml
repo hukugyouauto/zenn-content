@@ -1,0 +1,8 @@
+title: "デジタル庁AIガイドブック実践活用術"
+summary: "デジタル庁のAI駆動開発ガイドブックを徹底解説。設計効率化、品質管理、求められるスキル変化を網羅し、現場の開発スピードを数倍にする実践ノウハウをお届けします。"
+topics: ["ai", "dev", "productivity", "government"]
+published: true
+price: 300
+chapters:
+  - 01-intro
+  - 02-main
